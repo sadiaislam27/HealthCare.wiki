@@ -8,5 +8,5 @@ _Find more details in the [Read Me](https://github.com/sadiaislam27/HealthCare/b
 - **Sadia Islam**  ([sadiaislam27](https://github.com/sadiaislam))
 ## Important Links 
 - [UML Diagram](https://github.com/sadiaislam27/HealthCare/blob/master/UML.png)
-- Mock Up
+- Story Board Sequence
 - Javadoc
