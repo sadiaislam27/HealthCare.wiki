@@ -9,4 +9,4 @@ _Find more details in the [Read Me](https://github.com/sadiaislam27/HealthCare/b
 ## Important Links 
 - [UML Diagram](https://github.com/sadiaislam27/HealthCare/blob/master/UML.png)
 - [Sequence Board Diagram](https://github.com/sadiaislam27/HealthCare/blob/master/Sequence.png)
-- Javadoc
+- [JavaDoc](https://sadiaislam27.github.io/CardiacDoc/com/example/health_care/package-summary.html)
