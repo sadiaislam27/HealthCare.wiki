@@ -7,6 +7,6 @@ _Find more details in the [Read Me](https://github.com/sadiaislam27/HealthCare/b
 - **Omar Bin Sariffuzzaman** ([oMarMdo](https://github.com/oMarMdo))
 - **Sadia Islam**  ([sadiaislam27](https://github.com/sadiaislam))
 ## Important Links 
-- [UML Daigram](https://github.com/sadiaislam27/HealthCare/blob/master/UML.png)
+- [UML Diagram](https://github.com/sadiaislam27/HealthCare/blob/master/UML.png)
 - Mock Up
 - Javadoc
